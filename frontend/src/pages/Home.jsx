@@ -1,4 +1,5 @@
 import React from 'react';
+import Header from '../components/Header';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import WhoWeServe from '../components/WhoWeServe';
@@ -17,19 +18,32 @@ import Footer from '../components/Footer';
 const Home = () => {
   return (
     <div className="min-h-screen bg-white">
+      <Header />
       <Hero />
-      <About />
+      <div id="about">
+        <About />
+      </div>
       <WhoWeServe />
       <WorkingModel />
-      <CoreServices />
+      <div id="services">
+        <CoreServices />
+      </div>
       <WhyChooseUs />
-      <EngagementModels />
+      <div id="engagement">
+        <EngagementModels />
+      </div>
       <WhyHire />
-      <Results />
+      <div id="results">
+        <Results />
+      </div>
       <FutureOutlooks />
       <CompanyOwner />
-      <Testimonials />
-      <Contact />
+      <div id="testimonials">
+        <Testimonials />
+      </div>
+      <div id="contact">
+        <Contact />
+      </div>
       <Footer />
     </div>
   );
