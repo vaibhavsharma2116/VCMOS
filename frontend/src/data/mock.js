@@ -48,8 +48,12 @@ export const futureOutlooksData = {
 export const companyOwnerData = {
   title: "About Our Company Owner",
   name: "JAY GUPTA - FOUNDER & VIRTUAL CMO",
-  description: "JAY GUPTA is a seasoned business and marketing leader with 15+ years of experience in brand development, sales and marketing. He has worked closely with startups, emerging brands, and growing businesses to build strong market positioning and scalable revenue systems.",
-  image: "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg"
+  paragraphs: [
+    "With deep expertise in brand strategy, go-to-market planning, sales growth and execution-led marketing, JAY brings a practical, result-oriented approach rather than just theoritical planning. His leadership focuses on aligning branding, marketing, marketing and sales to derive sustainable growth.",
+    "Under his guidance, the VIRTUAL CMO Model is designed to act as a true business partner-helping companies move from vision to execution with clarity and accountability.",
+    "JAY has successfully built and scaled 3 brands of his own, giving him first hand entrepreneurial experience and a strong understanding of real-world business challenges. In addition, He is a Mentor of Change with NITI Ayog, Government of India, where he contributes to mentoring startups and guiding young entrepreneurs on strategy, growth and execution."
+  ],
+  image: "https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/rasak30r_Screenshot%202026-02-22%20185458.png"
 };
 
 export const heroData = {
