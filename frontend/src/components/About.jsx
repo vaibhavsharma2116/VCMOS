@@ -5,26 +5,45 @@ import { aboutData } from '../data/mock';
 const About = () => {
   return (
     <section className="py-24 px-6 bg-white">
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 text-center">
-          {aboutData.title}
-        </h2>
-        <p className="text-lg text-gray-700 mb-12 leading-relaxed text-center max-w-3xl mx-auto">
-          {aboutData.description}
-        </p>
-        
-        <div className="grid md:grid-cols-2 gap-6 mt-12">
-          {aboutData.highlights.map((highlight, index) => (
-            <div 
-              key={index}
-              className="flex items-start gap-4 p-6 bg-gray-50 rounded-lg border border-gray-200 hover:border-gray-300 transition-all duration-300"
-            >
-              <div className="flex-shrink-0 w-6 h-6 rounded-full bg-black flex items-center justify-center mt-1">
-                <Check className="h-4 w-4 text-white" />
-              </div>
-              <p className="text-gray-800 leading-relaxed">{highlight}</p>
+      <div className="max-w-6xl mx-auto">
+        <div className="flex flex-col lg:flex-row items-center gap-12">
+          {/* Left side - Content */}
+          <div className="lg:w-1/2">
+            <div className="mb-6">
+              <div className="w-16 h-1 bg-purple-600 mb-4"></div>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
+                ABOUT
+              </h2>
+              <h3 className="text-3xl md:text-4xl font-bold text-gray-900">
+                VCMO
+              </h3>
             </div>
-          ))}
+            
+            <div className="space-y-6">
+              {aboutData.paragraphs.map((paragraph, index) => (
+                <p key={index} className="text-lg text-gray-700 leading-relaxed">
+                  {index === 0 ? (
+                    <>
+                      We are a strategic <span className="font-bold">Virtual CMO (Chief Marketing Officer)</span> service company dedicated to help the startups, growing businesses, and future entrepreneurs in order to build strong brands and achieve sustainable growth.
+                    </>
+                  ) : (
+                    paragraph
+                  )}
+                </p>
+              ))}
+            </div>
+          </div>
+
+          {/* Right side - Image */}
+          <div className="lg:w-1/2">
+            <div className="relative rounded-lg overflow-hidden shadow-xl">
+              <img 
+                src="https://images.unsplash.com/39/lIZrwvbeRuuzqOoWJUEn_Photoaday_CSD%20%281%20of%201%29-5.jpg"
+                alt="Corporate Building"
+                className="w-full h-[500px] object-cover"
+              />
+            </div>
+          </div>
         </div>
       </div>
     </section>
