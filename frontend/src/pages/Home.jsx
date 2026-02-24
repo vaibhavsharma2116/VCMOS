@@ -1,7 +1,8 @@
 import React from 'react';
 import Hero from '../components/Hero';
 import About from '../components/About';
-import Services from '../components/Services';
+import WhoWeServe from '../components/WhoWeServe';
+import CoreServices from '../components/CoreServices';
 import WhyHire from '../components/WhyHire';
 import Results from '../components/Results';
 import Testimonials from '../components/Testimonials';
@@ -13,7 +14,8 @@ const Home = () => {
     <div className="min-h-screen bg-white">
       <Hero />
       <About />
-      <Services />
+      <WhoWeServe />
+      <CoreServices />
       <WhyHire />
       <Results />
       <Testimonials />
