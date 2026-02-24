@@ -10,8 +10,8 @@ const CompanyOwner = () => {
           <div className="lg:w-1/2 order-2 lg:order-1">
             <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-purple-600">
               <img 
-                src="https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/rasak30r_Screenshot%202026-02-22%20185458.png"
-                alt="Jay Gupta - Founder & Virtual CMO"
+                src={companyOwnerData.image}
+                alt={companyOwnerData.name}
                 className="w-full h-auto object-contain"
               />
             </div>
@@ -33,9 +33,28 @@ const CompanyOwner = () => {
               <h4 className="text-2xl font-bold mb-6" style={{ color: '#059669' }}>
                 {companyOwnerData.name}
               </h4>
-              <p className="text-lg text-gray-800 leading-relaxed">
-                {companyOwnerData.description}
-              </p>
+              
+              <div className="space-y-6">
+                {companyOwnerData.paragraphs.map((paragraph, index) => (
+                  <p key={index} className="text-gray-800 leading-relaxed">
+                    {paragraph.includes('brand strategy') ? (
+                      <>
+                        With deep expertise in <span className="font-semibold">brand strategy, go-to-market planning, sales growth and execution-led marketing</span>, JAY brings a practical, result-oriented approach rather than just theoritical planning. His leadership focuses on aligning branding, marketing, marketing and sales to derive sustainable growth.
+                      </>
+                    ) : paragraph.includes('designed to act') ? (
+                      <>
+                        Under his guidance, the VIRTUAL CMO Model is <span className="font-semibold">designed to act as a true business partner-helping companies</span> move from vision to execution with clarity and accountability.
+                      </>
+                    ) : paragraph.includes('3 brands') ? (
+                      <>
+                        JAY has successfully built and scaled <span className="font-semibold">3 brands of his own</span>, giving him first hand entrepreneurial experience and a strong understanding of real-world business challenges. In addition, He is a <span className="font-semibold">Mentor of Change with NITI Ayog, Government of India</span>, where he contributes to mentoring startups and guiding young entrepreneurs on strategy, growth and execution.
+                      </>
+                    ) : (
+                      paragraph
+                    )}
+                  </p>
+                ))}
+              </div>
             </div>
           </div>
         </div>
