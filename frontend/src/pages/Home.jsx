@@ -11,6 +11,7 @@ import WhyHire from '../components/WhyHire';
 import Results from '../components/Results';
 import FutureOutlooks from '../components/FutureOutlooks';
 import CompanyOwner from '../components/CompanyOwner';
+import FAQ from '../components/FAQ';
 import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
@@ -38,6 +39,7 @@ const Home = () => {
       </div>
       <FutureOutlooks />
       <CompanyOwner />
+      <FAQ />
       <div id="testimonials">
         <Testimonials />
       </div>
