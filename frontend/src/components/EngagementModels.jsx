@@ -2,12 +2,6 @@ import React from 'react';
 import { engagementModelsData } from '../data/mock';
 
 const EngagementModels = () => {
-  const modelImages = [
-    "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg",
-    "https://images.pexels.com/photos/1367274/pexels-photo-1367274.jpeg",
-    "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg"
-  ];
-
   return (
     <section className="py-24 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
@@ -39,21 +33,14 @@ const EngagementModels = () => {
             </div>
           </div>
 
-          {/* Right side - Vertical Image Stack */}
+          {/* Right side - Image from slide */}
           <div className="lg:w-1/2">
-            <div className="flex flex-col items-center gap-8">
-              {modelImages.map((img, index) => (
-                <div 
-                  key={index}
-                  className="w-64 h-64 rounded-3xl overflow-hidden border-4 border-purple-600 shadow-xl"
-                >
-                  <img 
-                    src={img}
-                    alt={`Engagement model ${index + 1}`}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              ))}
+            <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-purple-600">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/7hyzgfgr_Screenshot%202026-02-22%20185415.png"
+                alt="Engagement Models"
+                className="w-full h-auto object-contain"
+              />
             </div>
           </div>
         </div>

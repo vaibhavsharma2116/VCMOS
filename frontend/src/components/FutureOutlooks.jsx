@@ -42,9 +42,9 @@ const FutureOutlooks = () => {
           <div className="lg:w-1/2">
             <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-purple-600">
               <img 
-                src="https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg"
-                alt="Future Vision"
-                className="w-full h-[500px] object-cover"
+                src="https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/seheybmb_Screenshot%202026-02-22%20185438.png"
+                alt="Future Outlooks"
+                className="w-full h-auto object-contain"
               />
             </div>
           </div>

@@ -2,15 +2,6 @@ import React from 'react';
 import { whyChooseUsData } from '../data/mock';
 
 const WhyChooseUs = () => {
-  const teamImages = [
-    "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg",
-    "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg",
-    "https://images.pexels.com/photos/1367274/pexels-photo-1367274.jpeg",
-    "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg",
-    "https://images.pexels.com/photos/1181396/pexels-photo-1181396.jpeg",
-    "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg"
-  ];
-
   return (
     <section className="py-24 px-6 bg-gray-50">
       <div className="max-w-7xl mx-auto">
@@ -42,21 +33,14 @@ const WhyChooseUs = () => {
             </div>
           </div>
 
-          {/* Right side - Image Grid */}
+          {/* Right side - Image from slide */}
           <div className="lg:w-1/2">
-            <div className="grid grid-cols-2 gap-4">
-              {teamImages.map((img, index) => (
-                <div 
-                  key={index}
-                  className="rounded-2xl overflow-hidden border-4 border-purple-600 shadow-lg"
-                >
-                  <img 
-                    src={img}
-                    alt={`Team member ${index + 1}`}
-                    className="w-full h-48 object-cover"
-                  />
-                </div>
-              ))}
+            <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-purple-600">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/sm0sn4sv_Screenshot%202026-02-22%20185351.png"
+                alt="Why Choose Us"
+                className="w-full h-auto object-contain"
+              />
             </div>
           </div>
         </div>

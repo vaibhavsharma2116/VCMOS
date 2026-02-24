@@ -10,9 +10,9 @@ const CompanyOwner = () => {
           <div className="lg:w-1/2 order-2 lg:order-1">
             <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-purple-600">
               <img 
-                src={companyOwnerData.image}
-                alt={companyOwnerData.name}
-                className="w-full h-[600px] object-cover"
+                src="https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/rasak30r_Screenshot%202026-02-22%20185458.png"
+                alt="Jay Gupta - Founder & Virtual CMO"
+                className="w-full h-auto object-contain"
               />
             </div>
           </div>

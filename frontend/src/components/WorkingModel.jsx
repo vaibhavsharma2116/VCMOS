@@ -41,8 +41,8 @@ const WorkingModel = () => {
           <div className="lg:w-1/2">
             <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-purple-600">
               <img 
-                src="https://images.pexels.com/photos/6950122/pexels-photo-6950122.jpeg"
-                alt="Business Meeting"
+                src="https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/bsonu1tj_Screenshot%202026-02-22%20185330.png"
+                alt="Virtual CMO Working Model"
                 className="w-full h-[500px] object-cover"
               />
             </div>
