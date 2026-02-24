@@ -58,6 +58,138 @@ export const companyOwnerData = {
   image2: "https://customer-assets.emergentagent.com/job_virtual-cmo/artifacts/pxjwzwm9_Screenshot%202026-02-23%20151128.png"
 };
 
+export const faqData = {
+  title: "FAQ'S for Virtual CMO",
+  questions: [
+    {
+      id: 1,
+      question: "What is a Virtual CMO?",
+      answer: "A Virtual CMO (Chief Marketing Officer) is a marketing executive who provides strategic leadership and marketing direction. It helps startups and future entrepreneurs in order to build strong brands."
+    },
+    {
+      id: 2,
+      question: "How is a Virtual CMO different from a Marketing Consultant?",
+      answer: "A Virtual CMO takes ownership of your overall marketing strategy, aligns marketing with business goals, manages teams or vendors and drives long-term growth whereas A Marketing Consultant typically focuses in specific projects or campaigns."
+    },
+    {
+      id: 3,
+      question: "Who is a VCMO best suited for?",
+      answer: "VCMO services are ideal for:",
+      points: [
+        "Startups needing strategic direction",
+        "Small to mid-sized business scaling growth",
+        "Companies without in house senior marketing leadership",
+        "Organisations launching new products or entering into new markets"
+      ]
+    },
+    {
+      id: 4,
+      question: "What services does VCMO provides?",
+      points: [
+        "Marketing strategy development",
+        "Go-to market planning",
+        "Campaign oversights and optimisation",
+        "Brand positioning",
+        "Marketing team leadership",
+        "Performance tracking and reporting",
+        "Budget planning",
+        "ROI analysis"
+      ]
+    },
+    {
+      id: 5,
+      question: "What problems does VCMO solves?",
+      answer: "A Virtual CMO helps the businesses that struggle with:",
+      points: [
+        "Inconsistent marketing results",
+        "Lack of clear strategy",
+        "Poor ROI on ad spend",
+        "Misaligned sales and Marketing teams",
+        "Scaling challenges",
+        "Brand Confusion or Weak positioning"
+      ]
+    },
+    {
+      id: 6,
+      question: "How is success measured?",
+      answer: "Success is measured using clearly defined KPIs such as:",
+      points: [
+        "Revenue Growth",
+        "Lead Generation",
+        "Customer Acquistion Cost (CAC)",
+        "Conversion Rates",
+        "Marketing ROI",
+        "Brand Awareness metrics"
+      ],
+      note: "KPIs are aligned with the business goals from the start."
+    },
+    {
+      id: 7,
+      question: "Can a Virtual CMO help with digital marketing?",
+      answer: "Yes. A Virtual CMO oversees and optimizes:",
+      points: [
+        "SEO Strategy",
+        "Paid Advertizing (Google, linkedin etc)",
+        "Email Marketing",
+        "Content Marketing",
+        "Social media strategy",
+        "Marketing automation systems"
+      ]
+    },
+    {
+      id: 8,
+      question: "What makes your Virtual CMO service different?",
+      answer: "Strong Virtual CMO services stand out by:",
+      points: [
+        "Focusing on revenue",
+        "Combining strategy with execution oversight",
+        "Using data to drive decisions",
+        "Offering executive-level accountability",
+        "Delivering measurable ROI"
+      ]
+    },
+    {
+      id: 9,
+      question: "What results can I expect?",
+      answer: "While results depend on your industry and current marketing maturity, common outcomes include:",
+      points: [
+        "Clear, actionable marketing strategy",
+        "Improved lead quality and conversion rates",
+        "Stronger brand positioning",
+        "Better alignment between sales and marketing",
+        "Measurable ROI from marketing investments"
+      ]
+    },
+    {
+      id: 10,
+      question: "When should a company hire a VCMO instead of a full-time CMO?",
+      answer: "You should consider a VCMO when:",
+      points: [
+        "Revenue doesn't yet justify a $200K+ executive salary",
+        "You need strategy before building a marketing team",
+        "Growth has plateaued",
+        "Marketing lacks clear direction or measurable ROI",
+        "You're preparing for funding or acquisition"
+      ],
+      note: "A VCMO provides senior-level leadership without long-term payroll commitment."
+    },
+    {
+      id: 11,
+      question: "What are the reasons to hire a Virtual CMO?",
+      answer: "Hiring a Virtual CMO can be a smart move for the companies that need senior-level marketing leadership without the cost or commitment of a full-time executive. Here are the key reasons that the businesses choose to hire one:",
+      points: [
+        "Executive-Level Strategy without full time cost",
+        "Clear Marketing strategy and direction",
+        "Faster growth and Revenue focus",
+        "Leadership for your Marketing team",
+        "Scalable and flexible management",
+        "Better Marketing ROI",
+        "Ideal for startups"
+      ]
+    }
+  ]
+};
+
 export const heroData = {
   headline: "Strategic Growth. Measurable Results.",
   subheadline: "Expert marketing leadership without the full-time cost. Drive revenue, build brands, and scale your business with data-driven strategies.",
