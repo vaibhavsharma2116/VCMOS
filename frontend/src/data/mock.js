@@ -8,51 +8,100 @@ export const heroData = {
 };
 
 export const aboutData = {
-  title: "Virtual CMO Services",
-  description: "I partner with founders and executives to build scalable marketing systems that drive predictable growth. With over a decade of experience leading marketing teams and campaigns, I provide strategic oversight and hands-on execution.",
-  highlights: [
-    "15+ years of marketing leadership across B2B and B2C",
-    "Proven track record scaling companies from $1M to $50M+ ARR",
-    "Expert in performance marketing, brand strategy, and team building",
-    "Former CMO at venture-backed startups and Fortune 500 companies"
+  title: "About VCMO",
+  paragraphs: [
+    "We are a strategic Virtual CMO (Chief Marketing Officer) service company dedicated to help the startups, growing businesses, and future entrepreneurs in order to build strong brands and achieve sustainable growth.",
+    "We work as an extended leadership arm of our organisation, providing end to end marketing strategy, execution, and growth support - without the cost of a full-time CMO.",
+    "Our approach combines strategy, creativity, data and execution, ensuring marketing is not just an expense but a measurable growth engine for your business."
   ]
 };
 
-export const servicesData = [
+export const whoWeServeData = [
   {
     id: 1,
-    title: "Growth Strategy",
-    description: "Develop comprehensive marketing strategies aligned with your business goals. From market positioning to channel selection, create a roadmap for sustainable growth.",
-    icon: "TrendingUp"
+    title: "Startups",
+    description: "From Idea stage to market launch.",
+    icon: "Rocket"
   },
   {
     id: 2,
-    title: "Brand Positioning",
-    description: "Define and refine your brand identity to stand out in crowded markets. Craft messaging that resonates with your target audience and drives conversions.",
+    title: "Running Businesses",
+    description: "Scaling Growth, Improving Visibility and Increasing Revenue.",
+    icon: "TrendingUp"
+  },
+  {
+    id: 3,
+    title: "Upcoming Entrepreneurs",
+    description: "Businesses in planning or pre-launch phase.",
+    icon: "Lightbulb"
+  }
+];
+
+export const coreServicesData = [
+  {
+    id: 1,
+    title: "Brand Strategy and Brand Building",
+    items: [
+      "Brand Positioning and Brand Identity",
+      "Brand Story, vision and messaging",
+      "Logo, packaging and brand guidelines",
+      "Market and Competitor Analysis"
+    ],
+    icon: "Award"
+  },
+  {
+    id: 2,
+    title: "Market Strategy and Planning",
+    items: [
+      "Complete marketing roadmap (short term and long term)",
+      "Go-to-market (GTM) Strategy",
+      "Customer Aquisition & Retention Strategy",
+      "Budget Planning and ROI-focused execution"
+    ],
     icon: "Target"
   },
   {
     id: 3,
-    title: "Performance Marketing",
-    description: "Launch and optimize paid campaigns across all channels. Data-driven approach to maximize ROI and scale customer acquisition efficiently.",
-    icon: "BarChart3"
+    title: "Market Growth and Execution Support",
+    items: [
+      "Growth Marketing Frameworks",
+      "Sales Funnel Design and Optimisation",
+      "Performance Tracking and Reporting",
+      "Revenue-focused campaign planning"
+    ],
+    icon: "TrendingUp"
   },
   {
     id: 4,
-    title: "Funnel Optimization",
-    description: "Analyze and improve every stage of your customer journey. Increase conversion rates and lifetime value through systematic testing and optimization.",
-    icon: "Filter"
+    title: "Digital Marketing Services",
+    items: [
+      "Social Media Marketing and Managment",
+      "Performance Marketing (Meta, Google, Youtube ads)",
+      "SEO & Content Marketing",
+      "Website & Landing Page Strategy"
+    ],
+    icon: "Monitor"
   },
   {
     id: 5,
-    title: "Marketing Team Leadership",
-    description: "Build, train, and manage high-performing marketing teams. Establish processes, set KPIs, and create a culture of accountability and excellence.",
+    title: "Influencer & Creator Marketing",
+    items: [
+      "Influencer Identification & Onboarding",
+      "Campaign Planning and Execution",
+      "Affiliate & Collaborator Programs",
+      "Brand Collaborations and Partnerships"
+    ],
     icon: "Users"
   },
   {
     id: 6,
-    title: "Marketing Operations",
-    description: "Implement marketing tech stack, automate workflows, and establish reporting systems. Create operational efficiency for scalable growth.",
+    title: "Marketing Team and Vendor Management",
+    items: [
+      "Hiring and Managing Marketing teams",
+      "Agency and Vendor Coordination",
+      "KPI Setting & Performance Monitoring",
+      "Process and System Setup"
+    ],
     icon: "Settings"
   }
 ];
