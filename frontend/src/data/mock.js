@@ -1,5 +1,57 @@
 // Mock data for Virtual CMO Website
 
+export const workingModelData = {
+  title: "Our Working Model",
+  subtitle: "(Virtual CMO Approach)",
+  items: [
+    "Dedicated Virtual CMO aligned with your business goals",
+    "Weekly / Monthly Strategy Reviews",
+    "Hands-on execution support",
+    "Clear KPI's & Performance Metrics",
+    "Flexible Engagement Models"
+  ]
+};
+
+export const whyChooseUsData = {
+  title: "Why Choose Us",
+  reasons: [
+    "C-Suit level marketing leadership without the full time cost",
+    "Strong focus on execution, not just planning",
+    "Startup-friendly, scalable, and result oriented approach",
+    "Experience across multiple industries",
+    "Transparent communication & Measurable outcomes"
+  ]
+};
+
+export const engagementModelsData = {
+  title: "Engagement Models",
+  models: [
+    "Monthly Virtual CMO Retainer",
+    "Project Based Marketing Strategy",
+    "Brand Launch & Growth Packages",
+    "Performance and Scale-Up Programs"
+  ]
+};
+
+export const futureOutlooksData = {
+  title: "Our Future Outlooks",
+  mission: {
+    title: "MISSION",
+    description: "To empower the business with strategic marketing leadership and execution excellence, enabling them to build powerful brands and achieve long term growth."
+  },
+  vision: {
+    title: "VISION",
+    description: "To become a trusted growth partner for startups and businesses across India and Global Markets."
+  }
+};
+
+export const companyOwnerData = {
+  title: "About Our Company Owner",
+  name: "JAY GUPTA - FOUNDER & VIRTUAL CMO",
+  description: "JAY GUPTA is a seasoned business and marketing leader with 15+ years of experience in brand development, sales and marketing. He has worked closely with startups, emerging brands, and growing businesses to build strong market positioning and scalable revenue systems.",
+  image: "https://images.pexels.com/photos/3758159/pexels-photo-3758159.jpeg"
+};
+
 export const heroData = {
   headline: "Strategic Growth. Measurable Results.",
   subheadline: "Expert marketing leadership without the full-time cost. Drive revenue, build brands, and scale your business with data-driven strategies.",
